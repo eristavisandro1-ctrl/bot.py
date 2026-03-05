@@ -1,0 +1,11 @@
+name: Daily NBA Post
+on:
+  schedule:
+    - cron: '0 10 * * *' # 10 AM UTC
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - name: Run Bot
+        run: python bot.py
